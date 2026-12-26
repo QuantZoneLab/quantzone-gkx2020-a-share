@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+work/
+__pycache__/
+*.py[cod]
+*.parquet
+*.log
+.venv/
+.pytest_cache/

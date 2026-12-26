@@ -1,0 +1,578 @@
+[
+  {
+    "name": "mom_1m",
+    "category": "动量反转",
+    "pack": "G2",
+    "mode": "derived",
+    "label": "近21日复权收益率（短期反转）",
+    "start_date": "2008-01-02"
+  },
+  {
+    "name": "mom_3m",
+    "category": "动量反转",
+    "pack": "G2",
+    "mode": "derived",
+    "label": "近63日复权收益率",
+    "start_date": "2008-01-02"
+  },
+  {
+    "name": "mom_6m",
+    "category": "动量反转",
+    "pack": "G2",
+    "mode": "derived",
+    "label": "近126日复权收益率",
+    "start_date": "2008-01-02"
+  },
+  {
+    "name": "mom_12m_1m",
+    "category": "动量反转",
+    "pack": "G2",
+    "mode": "derived",
+    "label": "近252日剔除近21日动量（12-1动量）",
+    "start_date": "2008-01-02"
+  },
+  {
+    "name": "feat_dtpv_19",
+    "category": "动量反转",
+    "pack": "G4",
+    "mode": "raw",
+    "label": "20日日均收益率",
+    "start_date": "2008-02-01"
+  },
+  {
+    "name": "feat_dtpv_34",
+    "category": "动量反转",
+    "pack": "G4",
+    "mode": "raw",
+    "label": "20日上涨力量占比",
+    "start_date": "2008-02-01"
+  },
+  {
+    "name": "feat_dtpv_51",
+    "category": "动量反转",
+    "pack": "G4",
+    "mode": "raw",
+    "label": "20日高低价相对位置",
+    "start_date": "2008-02-01"
+  },
+  {
+    "name": "feat_dtpv_22",
+    "category": "动量反转",
+    "pack": "G4",
+    "mode": "raw",
+    "label": "20日阳线天数占比",
+    "start_date": "2008-02-01"
+  },
+  {
+    "name": "feat_dtpv_49",
+    "category": "动量反转",
+    "pack": "G4",
+    "mode": "raw",
+    "label": "20日最长连阳占比",
+    "start_date": "2008-02-01"
+  },
+  {
+    "name": "feat_dtpv_01",
+    "category": "动量反转",
+    "pack": "G4",
+    "mode": "raw",
+    "label": "20日向上跳空频率",
+    "start_date": "2008-02-01"
+  },
+  {
+    "name": "feat_tios_02",
+    "category": "动量反转",
+    "pack": "G4",
+    "mode": "raw",
+    "label": "随机指标 KDJ_K",
+    "start_date": "2008-01-14"
+  },
+  {
+    "name": "feat_tios_26",
+    "category": "动量反转",
+    "pack": "G4",
+    "mode": "raw",
+    "label": "10日相对强弱 RSI10",
+    "start_date": "2008-01-16"
+  },
+  {
+    "name": "feat_tios_40",
+    "category": "动量反转",
+    "pack": "G4",
+    "mode": "raw",
+    "label": "20日乖离率 BIAS20",
+    "start_date": "2008-01-29"
+  },
+  {
+    "name": "feat_tima_51",
+    "category": "动量反转",
+    "pack": "G5",
+    "mode": "close_ratio",
+    "label": "收盘价相对20日动态均线偏离",
+    "start_date": "2008-01-29"
+  },
+  {
+    "name": "feat_tima_57",
+    "category": "动量反转",
+    "pack": "G5",
+    "mode": "close_ratio",
+    "label": "收盘价相对60日动态均线偏离",
+    "start_date": "2008-04-01"
+  },
+  {
+    "name": "feat_tima_50",
+    "category": "动量反转",
+    "pack": "G5",
+    "mode": "close_ratio",
+    "label": "收盘价相对120日动态均线偏离",
+    "start_date": "2008-06-30"
+  },
+  {
+    "name": "feat_tima_52",
+    "category": "动量反转",
+    "pack": "G5",
+    "mode": "close_ratio",
+    "label": "收盘价相对250日动态均线偏离",
+    "start_date": "2009-01-08"
+  },
+  {
+    "name": "feat_tima_64",
+    "category": "动量反转",
+    "pack": "G5",
+    "mode": "raw",
+    "label": "三重指数平滑变化率 TRIX",
+    "start_date": "2008-01-03"
+  },
+  {
+    "name": "vol_1m",
+    "category": "波动风险",
+    "pack": "G2",
+    "mode": "derived",
+    "label": "近21日收益波动率",
+    "start_date": "2008-01-02"
+  },
+  {
+    "name": "vol_3m",
+    "category": "波动风险",
+    "pack": "G2",
+    "mode": "derived",
+    "label": "近63日收益波动率",
+    "start_date": "2008-01-02"
+  },
+  {
+    "name": "beta_252",
+    "category": "波动风险",
+    "pack": "G2",
+    "mode": "derived",
+    "label": "相对沪深300的252日滚动Beta",
+    "start_date": "2008-01-02"
+  },
+  {
+    "name": "feat_dtpv_05",
+    "category": "波动风险",
+    "pack": "G4",
+    "mode": "raw",
+    "label": "当日振幅",
+    "start_date": "2008-02-01"
+  },
+  {
+    "name": "feat_dtpv_32",
+    "category": "波动风险",
+    "pack": "G4",
+    "mode": "raw",
+    "label": "10日平均振幅",
+    "start_date": "2008-02-01"
+  },
+  {
+    "name": "feat_dtpv_58",
+    "category": "波动风险",
+    "pack": "G4",
+    "mode": "raw",
+    "label": "20日平均振幅",
+    "start_date": "2008-02-01"
+  },
+  {
+    "name": "feat_dtpv_02",
+    "category": "波动风险",
+    "pack": "G4",
+    "mode": "raw",
+    "label": "60日平均振幅",
+    "start_date": "2008-04-02"
+  },
+  {
+    "name": "feat_dtpv_04",
+    "category": "波动风险",
+    "pack": "G4",
+    "mode": "raw",
+    "label": "20日最大单日真实波幅比",
+    "start_date": "2008-02-01"
+  },
+  {
+    "name": "feat_dtpv_46",
+    "category": "波动风险",
+    "pack": "G4",
+    "mode": "raw",
+    "label": "20日窄幅整理频率",
+    "start_date": "2008-02-01"
+  },
+  {
+    "name": "feat_tios_56",
+    "category": "波动风险",
+    "pack": "G4",
+    "mode": "raw",
+    "label": "20日最大回撤 MDD20",
+    "start_date": "2008-01-29"
+  },
+  {
+    "name": "feat_tios_79",
+    "category": "波动风险",
+    "pack": "G4",
+    "mode": "raw",
+    "label": "60日最大回撤 MDD60",
+    "start_date": "2008-04-01"
+  },
+  {
+    "name": "feat_tios_42",
+    "category": "波动风险",
+    "pack": "G4",
+    "mode": "raw",
+    "label": "平均趋向指标 ADX",
+    "start_date": "2008-01-29"
+  },
+  {
+    "name": "feat_tios_47",
+    "category": "波动风险",
+    "pack": "G4",
+    "mode": "raw",
+    "label": "梅斯线 MASS",
+    "start_date": "2008-03-05"
+  },
+  {
+    "name": "log_amt_20",
+    "category": "换手流动性",
+    "pack": "G2",
+    "mode": "derived",
+    "label": "20日日均成交额对数",
+    "start_date": "2008-01-02"
+  },
+  {
+    "name": "feat_dtpv_06",
+    "category": "换手流动性",
+    "pack": "G4",
+    "mode": "raw",
+    "label": "5日/20日复权量比",
+    "start_date": "2008-02-01"
+  },
+  {
+    "name": "feat_dtpv_12",
+    "category": "换手流动性",
+    "pack": "G4",
+    "mode": "raw",
+    "label": "20日异常放量频率",
+    "start_date": "2008-02-01"
+  },
+  {
+    "name": "feat_dtpv_52",
+    "category": "换手流动性",
+    "pack": "G4",
+    "mode": "raw",
+    "label": "20日均量/最大量",
+    "start_date": "2008-02-01"
+  },
+  {
+    "name": "feat_dtpv_08",
+    "category": "换手流动性",
+    "pack": "G4",
+    "mode": "raw",
+    "label": "20日均价下方成交占比",
+    "start_date": "2008-02-01"
+  },
+  {
+    "name": "feat_dtpv_15",
+    "category": "换手流动性",
+    "pack": "G4",
+    "mode": "raw",
+    "label": "20日量价相关性",
+    "start_date": "2008-02-01"
+  },
+  {
+    "name": "feat_dtpv_35",
+    "category": "换手流动性",
+    "pack": "G4",
+    "mode": "raw",
+    "label": "20日阴阳线成交量比",
+    "start_date": "2008-02-01"
+  },
+  {
+    "name": "feat_dtpv_45",
+    "category": "换手流动性",
+    "pack": "G4",
+    "mode": "raw",
+    "label": "20日单位成交额价格冲击（Amihud）",
+    "start_date": "2008-02-01"
+  },
+  {
+    "name": "feat_tios_45",
+    "category": "换手流动性",
+    "pack": "G4",
+    "mode": "raw",
+    "label": "成交量比率 VR",
+    "start_date": "2008-02-14"
+  },
+  {
+    "name": "feat_tima_80",
+    "category": "换手流动性",
+    "pack": "G5",
+    "mode": "raw",
+    "label": "5日换手率均线 VOL5",
+    "start_date": "2008-01-08"
+  },
+  {
+    "name": "feat_tima_76",
+    "category": "换手流动性",
+    "pack": "G5",
+    "mode": "raw",
+    "label": "20日换手率均线 VOL20",
+    "start_date": "2008-01-29"
+  },
+  {
+    "name": "feat_tima_82",
+    "category": "换手流动性",
+    "pack": "G5",
+    "mode": "raw",
+    "label": "60日换手率均线 VOL60",
+    "start_date": "2008-04-01"
+  },
+  {
+    "name": "feat_tima_75",
+    "category": "换手流动性",
+    "pack": "G5",
+    "mode": "raw",
+    "label": "120日换手率均线 VOL120",
+    "start_date": "2008-06-30"
+  },
+  {
+    "name": "feat_tima_20",
+    "category": "换手流动性",
+    "pack": "G5",
+    "mode": "raw",
+    "label": "5日相对换手率均线 DAVOL5",
+    "start_date": "2008-06-30"
+  },
+  {
+    "name": "feat_tima_19",
+    "category": "换手流动性",
+    "pack": "G5",
+    "mode": "raw",
+    "label": "20日相对换手率均线 DAVOL20",
+    "start_date": "2008-06-30"
+  },
+  {
+    "name": "feat_fval_29",
+    "category": "基本面",
+    "pack": "G6",
+    "mode": "raw",
+    "label": "总市值",
+    "start_date": "2008-01-02"
+  },
+  {
+    "name": "feat_fval_31",
+    "category": "基本面",
+    "pack": "G6",
+    "mode": "raw",
+    "label": "流通A股市值",
+    "start_date": "2008-01-02"
+  },
+  {
+    "name": "feat_fval_18",
+    "category": "基本面",
+    "pack": "G6",
+    "mode": "raw",
+    "label": "账面市值比 BP（TTM）",
+    "start_date": "2008-01-02"
+  },
+  {
+    "name": "feat_fval_04",
+    "category": "基本面",
+    "pack": "G6",
+    "mode": "raw",
+    "label": "盈市率 EP（TTM）",
+    "start_date": "2008-01-02"
+  },
+  {
+    "name": "feat_fval_26",
+    "category": "基本面",
+    "pack": "G6",
+    "mode": "raw",
+    "label": "销售收益率 SP（TTM）",
+    "start_date": "2008-01-02"
+  },
+  {
+    "name": "feat_fval_10",
+    "category": "基本面",
+    "pack": "G6",
+    "mode": "raw",
+    "label": "现金收益率 CFP（TTM）",
+    "start_date": "2008-01-02"
+  },
+  {
+    "name": "feat_fval_20",
+    "category": "基本面",
+    "pack": "G6",
+    "mode": "raw",
+    "label": "股息率（TTM）",
+    "start_date": "2008-01-02"
+  },
+  {
+    "name": "feat_fval_39",
+    "category": "基本面",
+    "pack": "G6",
+    "mode": "raw",
+    "label": "企业倍数 EV/EBITDA（TTM）",
+    "start_date": "2008-01-02"
+  },
+  {
+    "name": "feat_fbal_14",
+    "category": "基本面",
+    "pack": "G6",
+    "mode": "raw",
+    "label": "资产负债率（TTM）",
+    "start_date": "2008-01-02"
+  },
+  {
+    "name": "feat_fbal_44",
+    "category": "基本面",
+    "pack": "G6",
+    "mode": "raw",
+    "label": "速动比率（TTM）",
+    "start_date": "2008-01-02"
+  },
+  {
+    "name": "feat_fopr_24",
+    "category": "基本面",
+    "pack": "G7",
+    "mode": "raw",
+    "label": "净资产收益率 ROE（TTM）",
+    "start_date": "2008-01-02"
+  },
+  {
+    "name": "feat_fopr_34",
+    "category": "基本面",
+    "pack": "G7",
+    "mode": "raw",
+    "label": "总资产净利率 ROA（TTM）",
+    "start_date": "2008-01-02"
+  },
+  {
+    "name": "feat_fopr_36",
+    "category": "基本面",
+    "pack": "G7",
+    "mode": "raw",
+    "label": "投入资本回报率 ROIC（TTM）",
+    "start_date": "2008-01-02"
+  },
+  {
+    "name": "feat_fopr_40",
+    "category": "基本面",
+    "pack": "G7",
+    "mode": "raw",
+    "label": "销售毛利率（TTM）",
+    "start_date": "2008-01-02"
+  },
+  {
+    "name": "feat_fopr_38",
+    "category": "基本面",
+    "pack": "G7",
+    "mode": "raw",
+    "label": "销售净利率（TTM）",
+    "start_date": "2008-01-02"
+  },
+  {
+    "name": "feat_fopr_78",
+    "category": "基本面",
+    "pack": "G7",
+    "mode": "raw",
+    "label": "总资产周转率（TTM）",
+    "start_date": "2008-01-02"
+  },
+  {
+    "name": "feat_fcfl_14",
+    "category": "基本面",
+    "pack": "G7",
+    "mode": "raw",
+    "label": "经营现金流/负债合计（TTM）",
+    "start_date": "2008-01-02"
+  },
+  {
+    "name": "feat_fcfl_16",
+    "category": "基本面",
+    "pack": "G7",
+    "mode": "raw",
+    "label": "盈余现金保障倍数（TTM）",
+    "start_date": "2008-01-02"
+  },
+  {
+    "name": "feat_fyoy_17",
+    "category": "基本面",
+    "pack": "G8",
+    "mode": "raw",
+    "label": "营业收入同比（TTM）",
+    "start_date": "2008-01-02"
+  },
+  {
+    "name": "feat_fyoy_25",
+    "category": "基本面",
+    "pack": "G8",
+    "mode": "raw",
+    "label": "归母净利同比（TTM）",
+    "start_date": "2008-01-02"
+  },
+  {
+    "name": "feat_fyoy_15",
+    "category": "基本面",
+    "pack": "G8",
+    "mode": "raw",
+    "label": "毛利润同比（TTM）",
+    "start_date": "2008-01-02"
+  },
+  {
+    "name": "feat_fyoy_29",
+    "category": "基本面",
+    "pack": "G8",
+    "mode": "raw",
+    "label": "经营现金流同比（TTM）",
+    "start_date": "2008-01-02"
+  },
+  {
+    "name": "feat_fimp_04",
+    "category": "基本面",
+    "pack": "G8",
+    "mode": "raw",
+    "label": "扣非摊薄ROE季度环比改善",
+    "start_date": "2008-04-11"
+  },
+  {
+    "name": "feat_fimp_13",
+    "category": "基本面",
+    "pack": "G8",
+    "mode": "raw",
+    "label": "总资产报酬率年度变化",
+    "start_date": "2008-04-11"
+  },
+  {
+    "name": "feat_fgro_54",
+    "category": "基本面",
+    "pack": "G8",
+    "mode": "raw",
+    "label": "ROE增速多窗口合成",
+    "start_date": "2010-04-13"
+  },
+  {
+    "name": "feat_fgro_59",
+    "category": "基本面",
+    "pack": "G8",
+    "mode": "raw",
+    "label": "归母净利润波动调整增速多窗口合成",
+    "start_date": "2010-07-06"
+  }
+]
